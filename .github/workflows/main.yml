@@ -1,0 +1,40 @@
+name: CI Entry Point
+
+on:
+  workflow_dispatch:
+#  push:
+#    paths-ignore:
+#      - 'README.md'
+#      - 'requirements-test.txt'
+#      - 'shell.nix'
+
+jobs:
+  module1:
+    uses: ./.github/workflows/module1.yml
+
+  module2:
+    uses: ./.github/workflows/module2.yml
+
+  # module3:
+  #   uses: ./.github/workflows/module3.yml
+
+  # module4:
+  #   uses: ./.github/workflows/module4.yml
+
+  # module5:
+  #   uses: ./.github/workflows/module5.yml
+
+  # module6:
+  #   uses: ./.github/workflows/module6.yml
+
+  # module7:
+  #   uses: ./.github/workflows/module7.yml
+
+  # module8:
+  #   uses: ./.github/workflows/module8.yml
+
+  # module9:
+  #   uses: ./.github/workflows/module9.yml
+
+  # module10:
+  #   uses: ./.github/workflows/module10.yml

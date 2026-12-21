@@ -1,0 +1,20 @@
+name: Maodule 2
+
+on:
+  workflow_call:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: module2/2-1-assignemnt
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Run tests
+        run: >
+          uv run --no-project --python 3.12
+          --with-requirements requirements.txt
+          --with-requirements ../../requirements-test.txt
+          -- pytest --nbmake .

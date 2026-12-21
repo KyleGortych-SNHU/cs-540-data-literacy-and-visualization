@@ -1,0 +1,6 @@
+pytest
+nbmake
+testbook
+ipykernel
+ipywidgets
+setuptools<81

@@ -1,0 +1,20 @@
+name: Module 1
+
+on:
+  workflow_call:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        wroking-directory: module1/1-2-assignment
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - uses: Run tests
+        run: >
+          uv run --no-project --python 3.12
+          --with-requirements requirements.txt
+          --with-requirements ../../requirements-test.txt
+          -- pytest tests
